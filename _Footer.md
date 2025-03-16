@@ -1,0 +1,1 @@
+[MineStatus](https://github.com/MSCPO/MineStatus) ——只是一款轻量简单的 Minecraft 服务器查询 API。
